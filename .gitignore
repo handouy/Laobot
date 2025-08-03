@@ -1,0 +1,7 @@
+/deps
+/.vscode
+/assets
+/moon
+/plugins/*
+!/plugins/.gitkeep
+config.lua
